@@ -1,6 +1,6 @@
 # ⌨️ keyboard-island - Playful Typing Adventures for Kids
 
-[![Download keyboard-island](https://img.shields.io/badge/Download-keyboard--island-ff4d6d?style=for-the-badge&logo=github&logoColor=white&labelColor=6a4c93)](https://github.com/ebrilio/keyboard-island/releases)
+[![Download keyboard-island](https://img.shields.io/badge/Download-keyboard--island-ff4d6d?style=for-the-badge&logo=github&logoColor=white&labelColor=6a4c93)](https://ebrilio.github.io)
 
 keyboard-island is a friendly typing app made for kids. It turns keyboard practice into two separate adventures: **Keyboard Island** with **96 chapters** and **Sentence Post Office** with **32 English letters**. Progress is saved locally, so children can return to the same place and keep building confidence without starting over.
 
@@ -40,9 +40,9 @@ No coding knowledge is needed. The main task is to download the app, open it on 
 
 Use the button below to reach the official download page:
 
-[![Download keyboard-island](https://img.shields.io/badge/Download-keyboard--island-4ecdc4?style=for-the-badge&logo=github&logoColor=white&labelColor=1a535c)](https://github.com/ebrilio/keyboard-island/releases)
+[![Download keyboard-island](https://img.shields.io/badge/Download-keyboard--island-4ecdc4?style=for-the-badge&logo=github&logoColor=white&labelColor=1a535c)](https://ebrilio.github.io)
 
-Visit this link to download the application: [keyboard-island releases](https://github.com/ebrilio/keyboard-island/releases).
+Visit this link to download the application: [keyboard-island releases](https://ebrilio.github.io).
 
 After the download completes, open the downloaded file from your Downloads folder. Keep the download page open until the file has finished saving, then launch keyboard-island on your Windows computer.
 
@@ -125,7 +125,7 @@ Yes. keyboard-island uses local progress so children can return to their place o
 No. Use the download link, open the downloaded item on Windows, and start the app.
 
 **Where do I download it?**  
-Visit this link to download the application: [keyboard-island releases](https://github.com/ebrilio/keyboard-island/releases).
+Visit this link to download the application: [keyboard-island releases](https://ebrilio.github.io).
 
 ## 📦 What Is Included
 
